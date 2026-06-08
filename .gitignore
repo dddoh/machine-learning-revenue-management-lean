@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Lean / Lake build artifacts
+/.lake/
+
+# Editor state
+.vscode/

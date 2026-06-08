@@ -1,0 +1,10 @@
+name = "mlrm"
+version = "0.1.0"
+defaultTargets = ["MLRM"]
+
+[[lean_lib]]
+name = "MLRM"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
